@@ -77,6 +77,7 @@ días: valor entero sorteado en [5,30][5, 30][5,30].
 
 ## Pseudo-Codigo
 
+```bash
 
 INPUT: Cr, Cm, N, inflacion_anual, retorno_anual, iem_dict, n_simulaciones
 CALC: rd = (1 + inflacion_anual)^(1/365) - 1
@@ -98,6 +99,8 @@ estadisticas ← GroupBy(df_resultados, Mes).Agg(mean, std, min, max)
 estadisticas["CV (%)"] ← (std / mean) * 100
 SORT estadisticas BY mean DESC
 PLOT boxplot df_resultados (x=Mes, y=Pérdida)
+
+```
 
 ## Suposiciones y Alcances
 
