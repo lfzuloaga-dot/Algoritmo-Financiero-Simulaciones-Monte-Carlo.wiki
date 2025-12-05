@@ -13,11 +13,7 @@
 
 * Parámetros del Modelo
 
-* Flujo del Algoritmo
-
 * Pseudocódigo
-
-* Complejidad Computacional
 
 * Suposiciones y Alcances
 
@@ -39,19 +35,22 @@ Salidas principales:
 ## Fundamentos Matemáticos
 
 * Conversión de tasas anuales a diarias
-rd=(1+rinflacioˊn)1365−1r_d = (1 + r_{\text{inflación}})^{\frac{1}{365}} - 1rd​=(1+rinflacion​)3651​−1
-id=(1+rretorno)1365−1i_d = (1 + r_{\text{retorno}})^{\frac{1}{365}} - 1id​=(1+rretorno​)3651​−1
 
-* Componentes financieros por simulación (para ddd días)
+<img width="263" height="106" alt="image" src="https://github.com/user-attachments/assets/8e3243f3-3743-4af9-9524-a8ecddfd5d54" />
 
-* Ajuste por inflación: Ainfl(d)=(1+rd)dA_{\text{infl}}(d) = (1 + r_d)^dAinfl​(d)=(1+rd​)d
+* Componentes financieros por simulacion
 
-* Costo de oportunidad (rendimiento dejado de percibir): Aoport(d)=(1+id)d−1A_{\text{oport}}(d) = (1 + i_d)^d - 1Aoport​(d)=(1+id​)d−1
+Ajuste por Inflacion: 
+
+<img width="194" height="53" alt="image" src="https://github.com/user-attachments/assets/6e5b68f4-34d8-43b0-8592-e7b9744cdc66" />
+
+Costo de oportunidad (rendimiento dejado de percibir): 
+
+<img width="219" height="42" alt="image" src="https://github.com/user-attachments/assets/25af34f1-a688-469c-9534-ffd5baa6a7e3" />
 
 * Pérdida por simulación
+<img width="629" height="112" alt="image" src="https://github.com/user-attachments/assets/83e1b053-48cb-45aa-9a26-a72fca836355" />
 
-Sea Ctotal=Cr+CmC_{\text{total}} = C_r + C_mCtotal​=Cr​+Cm​, NNN el número de aviones, y ImesI_{\text{mes}}Imes​ el índice estacional:
-* Perdida=N⋅Ctotal⋅(Ainfl(d)+Aoport(d))⋅Imes\text{Pérdida} = N \cdot C_{\text{total}} \cdot \big(A_{\text{infl}}(d) + A_{\text{oport}}(d)\big) \cdot I_{\text{mes}}Peˊrdida=N⋅Ctotal​⋅(Ainfl​(d)+Aoport​(d))⋅Imes​
 
 ## Parámetros del Modelo
 
